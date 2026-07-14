@@ -1,0 +1,8 @@
+{
+  "name": "ytscan-youtube-api-dashboard",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ytscan — YouTube Data API v3 기반 채널·영상 탐색 대시보드",
+  "scripts": { "start": "node server.js", "check": "node --check server.js && node --check public/app.js" },
+  "engines": { "node": ">=18" }
+}

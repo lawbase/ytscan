@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ytscan — YouTube 채널과 영상을 실제 데이터로 탐색하는 대시보드">
+  <title>ytscan — YouTube 데이터 탐색기</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+</head>
+<body>
+  <header><a class="brand" href="/"><img src="ytscan-logo.png" alt=""><span>yt<strong>scan</strong></span></a><span id="apiStatus" class="status">API 확인 중</span></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUTUBE DATA EXPLORER</p><h1>다음 성장 채널을<br><em>데이터로 발견하세요.</em></h1>
+      <p>실제 YouTube 데이터를 검색하고, 채널 규모와 최신 영상 성과를 한 화면에서 살펴보세요.</p>
+      <form id="searchForm" class="search"><input id="query" type="search" placeholder="키워드, 주제, 채널명 검색" required maxlength="100" autocomplete="off"><select id="type" aria-label="검색 유형"><option value="channel">채널</option><option value="video">영상</option></select><button>검색</button></form>
+      <div class="quick"><span>빠른 탐색</span><button data-q="AI 도구">AI 도구</button><button data-q="재테크">재테크</button><button data-q="요리 쇼츠">요리 쇼츠</button><button data-q="여행 브이로그">여행</button></div>
+    </section>
+    <section class="metrics"><article><strong id="resultCount">—</strong><span>현재 검색 결과</span></article><article><strong>실시간</strong><span>YouTube API 연결</span></article><article><strong>5분</strong><span>서버 캐시</span></article></section>
+    <section class="results"><div class="section-head"><div><p class="eyebrow">DISCOVER</p><h2 id="resultTitle">채널을 검색해 보세요</h2></div><div id="loading" class="loader" hidden></div></div><div id="notice" class="notice">검색어를 입력하면 실제 YouTube 채널 정보와 통계를 불러옵니다.</div><div id="grid" class="grid"></div><div class="pager"><button id="prev" hidden>← 이전</button><button id="next" hidden>다음 →</button></div></section>
+  </main>
+  <dialog id="detail"><button class="close" aria-label="닫기">×</button><div id="detailBody"></div></dialog>
+  <footer>ytscan은 YouTube와 제휴 또는 승인 관계가 없는 독립 도구입니다. 수익 추정치는 제공하지 않습니다.</footer>
+  <script src="app.js" defer></script>
+</body></html>
